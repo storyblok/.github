@@ -58,3 +58,22 @@ Storyblok is a headless content management system (CMS) that empowers developers
 | [`storyblok/php-tiptap-extension`](https://github.com/storyblok/php-tiptap-extension)       | ![php-tiptap-extension version](https://img.shields.io/packagist/v/storyblok/php-tiptap-extension.svg?label=%20&color=8d60ff)  | ![php-tiptap-extension](https://img.shields.io/packagist/dm/storyblok/php-tiptap-extension.svg?label=%20&color=8d60ff)   |
 | [`@storyblok/app-extension-auth` ](https://github.com/storyblok/app-extension-auth)         | ![@storyblok/app-extension-auth](https://img.shields.io/npm/v/@storyblok/app-extension-auth/latest.svg?label=%20&color=8d60ff) | ![@storyblok/app-extension-auth](https://img.shields.io/npm/dm/@storyblok/app-extension-auth.svg?label=%20&color=8d60ff) |
 | [`@storyblok/create-demo` ](https://github.com/storyblok/storyblok-create-demo)             | ![@storyblok/create-demo](https://img.shields.io/npm/v/@storyblok/create-demo/latest.svg?label=%20&color=8d60ff)               | ![@storyblok/js](https://img.shields.io/npm/dm/@storyblok/create-demo.svg?label=%20&color=8d60ff)                        |
+
+## Kotlin
+
+| Package                                                                                                                  | Version                                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------------------- |
+| [`com.storyblok:ktor-client-storyblok`](https://github.com/storyblok/storyblok-kotlin/tree/main/ktor-client-storyblok) | ![ktor-client-storyblok version](https://img.shields.io/maven-central/v/com.storyblok/ktor-client-storyblok?label=%20&color=7F52FF&logo=kotlin) |
+| [`com.storyblok:content-api-client`](https://github.com/storyblok/storyblok-kotlin/tree/main/content-api-client)       | ![content-api-client version](https://img.shields.io/maven-central/v/com.storyblok/content-api-client?label=%20&color=7F52FF&logo=kotlin)       |
+| [`com.storyblok:storyblok-compose`](https://github.com/storyblok/storyblok-kotlin/tree/main/storyblok-compose)         | ![storyblok-compose version](https://img.shields.io/maven-central/v/com.storyblok/storyblok-compose?label=%20&color=7F52FF&logo=kotlin)         |
+| [`com.storyblok:storyblok-material3`](https://github.com/storyblok/storyblok-kotlin/tree/main/storyblok-material3)     | ![storyblok-material3 version](https://img.shields.io/maven-central/v/com.storyblok/storyblok-material3?label=%20&color=7F52FF&logo=kotlin)     |
+
+## Swift
+
+[![Swift versions](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fstoryblok%2Fstoryblok-swift%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/storyblok/storyblok-swift) [![Platforms](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fstoryblok%2Fstoryblok-swift%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/storyblok/storyblok-swift)
+
+| Product                                                                                               | Version                                                                                                              |
+| ----------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- |
+| [`URLSessionExtension`](https://storyblok.github.io/storyblok-swift/documentation/urlsessionextension) | ![URLSessionExtension version](https://img.shields.io/github/v/release/storyblok/storyblok-swift?label=%20&color=F05138&logo=swift) |
+| [`StoryblokClient`](https://storyblok.github.io/storyblok-swift/documentation/storyblokclient)         | ![StoryblokClient version](https://img.shields.io/github/v/release/storyblok/storyblok-swift?label=%20&color=F05138&logo=swift)     |
+| [`StoryblokUI`](https://storyblok.github.io/storyblok-swift/documentation/storyblokui)                 | ![StoryblokUI version](https://img.shields.io/github/v/release/storyblok/storyblok-swift?label=%20&color=F05138&logo=swift)         |
